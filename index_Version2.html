@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AS Boutique — Shop</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>AS Boutique</h1>
+    <nav>
+      <a href="index.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="admin-link" href="admin.html">Owner (Admin)</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Welcome to AS Boutique</h2>
+      <p>Handpicked sarees, kurtis, jewellery, educational & sports items and more — browse our catalogue and order via WhatsApp.</p>
+    </section>
+
+    <section id="categories" class="categories" aria-label="Categories">
+      <!-- categories injected by app.js -->
+    </section>
+
+    <section id="products" class="product-grid" aria-live="polite">
+      <!-- products injected by app.js -->
+    </section>
+
+    <template id="product-template">
+      <article class="product-card" role="article">
+        <img class="product-image" alt="" />
+        <div class="product-info">
+          <h3 class="product-title"></h3>
+          <p class="product-desc"></p>
+          <div class="product-meta">
+            <span class="product-price"></span>
+            <button class="buy-btn" type="button">Buy via WhatsApp</button>
+          </div>
+        </div>
+      </article>
+    </template>
+  </main>
+
+  <footer class="site-footer">
+    <p>AS Boutique — Orders confirmed via WhatsApp.</p>
+    <p>WhatsApp: <a id="wa-number" href="#" target="_blank" rel="noopener">+91 8056278123</a></p>
+    <p>Owner email: <a id="owner-email" href="mailto:anusrianut@gmail.com">anusrianut@gmail.com</a></p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
